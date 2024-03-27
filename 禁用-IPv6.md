@@ -23,7 +23,7 @@ net.ipv6.conf.default.disable_ipv6=1
 net.ipv6.conf.lo.disable_ipv6=1
 ```
 
-输入完毕并检查无误后，按下 键盘左上角的 `ESC` 键退出编辑模式，然后按下 `:wq` 这三个键（意思是：冒号，write，quit）来
+输入完毕并检查无误后，按下 键盘左上角的 `ESC` 键退出编辑模式，然后按下 `:wq` 这三个键（意思是 冒号，write，quit）来
 保存并关闭文件, 然后重启 `sysctl`
 ```
 sudo sysctl -p
