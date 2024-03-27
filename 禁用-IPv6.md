@@ -15,7 +15,7 @@
 sudo vi /etc/sysctl.conf
 ```
 
-在文件的最后加入下面几行。
+用 下箭头 `∇` 将光标移到文件末尾， 然后按下 `i` 键将文件切换到编辑模式。在文件的最后加入下面几行。
 ```
 # IPv6 disabled
 net.ipv6.conf.all.disable_ipv6=1
@@ -23,6 +23,7 @@ net.ipv6.conf.default.disable_ipv6=1
 net.ipv6.conf.lo.disable_ipv6=1
 ```
 
+输入完毕并检查无误后，按下 键盘左上角的 `ESC` 键退出编辑模式，然后按下 `:wq` 这三个键（意思是：冒号，write，quit）来
 保存并关闭文件, 然后重启 `sysctl`
 ```
 sudo sysctl -p
