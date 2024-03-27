@@ -15,7 +15,7 @@
 sudo vi /etc/sysctl.conf
 ```
 
-在文件的最后加入下面的行。
+在文件的最后加入下面几行。
 ```
 # IPv6 disabled
 net.ipv6.conf.all.disable_ipv6=1
