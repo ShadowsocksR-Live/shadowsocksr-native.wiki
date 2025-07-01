@@ -3,12 +3,14 @@
 定义 `base64` 为 [URL safe base64](https://zh.wikipedia.org/wiki/Base64#%E5%9C%A8URL%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8), 且不带 `padding` (没有末尾的等于号), 具体格式如下：
 
 `
-ssr://base64(host:port:protocol:method:obfs:base64pass/?obfsparam=base64param&protoparam=base64param&remarks=base64remarks&group=base64group&udpport=0&uot=0&ot_enable=0&ot_domain=base64domain&ot_path=base64path)
+ssr://base64(host:port:protocol:method:obfs:base64pass/?obfsparam=base64param&protoparam=base64param&remarks=base64remarks&group=base64group&udpport=0&uot=0&ot_enable=0&ot_domain=base64domain&ot_path=base64path&dangerous_mode=false)
 `
 
 其中, `base64pass` 及之前以 `:` 分隔的, 不可省略, 而 `/?` 及其后面的内容, 可按需要写上.
 
-对 `over TLS` 的相关信息是 `ot_enable`, `ot_domain`, `ot_path`.
+对 `over TLS` 的相关信息是 `ot_enable`, `ot_domain`, `ot_path`, `dangerous_mode`.
+如果啓用 `dangerous_mode` 模式（ dangerous_mode 項存在且其值爲 `true`），則客戶端不再進行證書驗證，
+這有可能遭到 中間人攻擊，好處是免除了冗長的根證書文件的攜帶。
 
 字符串使用 `UTF8` 编码, 编码后必须以 `urlsafebase64` 编码，包括 密码、混淆参数、协议参数、备注、group、ot_domain、ot_path.
 
